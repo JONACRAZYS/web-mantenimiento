@@ -6,7 +6,4 @@ services:
     restart: unless-stopped
     ports:
       - "8099:80"
-    deploy:
-      resources:
-        limits:
-          memory: 64M
+    restart: unless-stopped
