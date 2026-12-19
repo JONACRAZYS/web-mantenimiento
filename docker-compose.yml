@@ -6,11 +6,6 @@ services:
     restart: unless-stopped
     ports:
       - "8099:80"
-    volumes:
-      # Tus fotos: súbelas por SFTP/SMB a esta carpeta, sin reconstruir el contenedor.
-      # Si lo despliegas desde el editor web de Portainer usa ruta absoluta:
-      # /opt/web-mantenimiento/img:/usr/share/nginx/html/img:ro
-      - ./img:/usr/share/nginx/html/img:ro
     deploy:
       resources:
         limits:
