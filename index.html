@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JB Tech Support | Mantenimiento y armado de PC en Tlajomulco de Zúñiga</title>
+  <meta name="description" content="Mantenimiento de computadoras y armado de PC a medida en Tlajomulco de Zúñiga, Jalisco.">
+  <meta name="theme-color" content="#09090b">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: {
+      display: ['"Space Grotesk"', 'sans-serif'], sans: ['Inter', 'system-ui', 'sans-serif'] } } } }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navbar: cambia el nombre aquí y en el pie de página -->
+  <nav class="nav">
+    <div class="wrap flex h-full items-center justify-between">
+      <a href="#inicio" class="brand font-display">JB Tech <span class="hidden sm:inline">Support</span></a>
+      <div class="flex items-center gap-5 text-sm sm:gap-8">
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#trabajos" class="nav-link">Trabajos</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="inicio" class="hero">
+    <div class="media" data-ph="img/hero.jpg · 1920×1080"><img src="img/hero.jpg" alt="" fetchpriority="high"></div>
+    <div class="hero-shade"></div>
+    <div class="wrap hero-copy">
+      <h1>Mantenimiento y Ensamble de PC</h1>
+      <p>Equipos limpios, rápidos y armados a tu medida, en Tlajomulco de Zúñiga.</p>
+      <a data-wa class="btn">Escríbeme por WhatsApp</a>
+    </div>
+  </header>
+
+  <!-- Servicios -->
+  <section id="servicios">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <h2>Servicios</h2>
+        <p>Lo que hago con tu equipo, de principio a fin.</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card rv">
+          <div class="media" data-ph="img/servicio-mantenimiento.jpg · 800×1000"><img loading="lazy" src="img/servicio-mantenimiento.jpg" alt="Mantenimiento de computadora"></div>
+          <div class="card-body">
+            <h3>Mantenimiento</h3>
+            <p>Limpieza interna, pasta térmica nueva y revisión completa para que tu equipo vuelva a rendir.</p>
+          </div>
+        </article>
+        <article class="card rv">
+          <div class="media" data-ph="img/servicio-armado.jpg · 800×1000"><img loading="lazy" src="img/servicio-armado.jpg" alt="Armado de PC a medida"></div>
+          <div class="card-body">
+            <h3>Armado a medida</h3>
+            <p>PC para uso personal, gamer, workstation o de oficina, con piezas elegidas para tu uso.</p>
+          </div>
+        </article>
+        <article class="card rv">
+          <div class="media" data-ph="img/servicio-upgrade.jpg · 800×1000"><img loading="lazy" src="img/servicio-upgrade.jpg" alt="Upgrade de componentes"></div>
+          <div class="card-body">
+            <h3>Upgrades</h3>
+            <p>Más memoria, almacenamiento o una nueva tarjeta de video sin cambiar todo el equipo.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trabajos -->
+  <section id="trabajos" class="works">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <h2>Trabajos</h2>
+        <p>Equipos reales, antes y después de pasar por el taller.</p>
+      </div>
+
+      <!-- Comparador antes / después -->
+      <div class="ba rv" id="ba">
+        <div class="media" data-ph="img/despues-1.jpg · 1600×1000"><img src="img/despues-1.jpg" alt="Equipo después del servicio" loading="lazy" draggable="false"></div>
+        <div class="media ba-before" data-ph="img/antes-1.jpg · 1600×1000"><img src="img/antes-1.jpg" alt="Equipo antes del servicio" loading="lazy" draggable="false"></div>
+        <span class="tag tag-l">Antes</span>
+        <span class="tag tag-r">Después</span>
+        <div class="ba-line"><span class="ba-knob"></span></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Deslizar para comparar antes y después">
+      </div>
+      <p class="cap rv">Limpieza profunda y gestión de cables. Desliza para comparar.</p>
+
+      <!-- Galería -->
+      <div class="masonry" id="gallery">
+        <button class="shot rv" style="aspect-ratio:4/5" aria-label="Ver trabajo 1: Ensamble blanco" data-title="Ensamble blanco" data-description="Mantenimiento profundo, cambio de pasta térmica y montaje superior de enfriamiento líquido 240 mm."><span class="media" data-ph="img/trabajo-1.jpg · 1200×1500"><img loading="lazy" src="img/trabajo-1.jpg" alt="Ensamble blanco"></span><span class="shot-caption"><strong>Ensamble blanco</strong><span>Mantenimiento profundo, cambio de pasta térmica y montaje superior de enfriamiento líquido 240 mm.</span></span></button>
+        <button class="shot rv" style="aspect-ratio:4/3" aria-label="Ver trabajo 2: Ensamble negro / rojo" data-title="Ensamble negro / rojo" data-description="Armado a medida, gestión de cables oculta, montaje vertical de GPU y pantalla de monitoreo."><span class="media" data-ph="img/trabajo-2.jpg · 1200×900"><img loading="lazy" src="img/trabajo-2.jpg" alt="Ensamble negro / rojo"></span><span class="shot-caption"><strong>Ensamble negro / rojo</strong><span>Armado a medida, gestión de cables oculta, montaje vertical de GPU y pantalla de monitoreo.</span></span></button>
+        <button class="shot rv" style="aspect-ratio:1/1" aria-label="Ver trabajo 3: Setup completo" data-title="Setup completo" data-description="Optimización de sistema, activación de perfil XMP/EXPO y pruebas de temperatura bajo carga."><span class="media" data-ph="img/trabajo-3.jpg · 1200×1200"><img loading="lazy" src="img/trabajo-3.jpg" alt="Setup completo"></span><span class="shot-caption"><strong>Setup completo</strong><span>Optimización de sistema, activación de perfil XMP/EXPO y pruebas de temperatura bajo carga.</span></span></button>
+        <button class="shot rv" style="aspect-ratio:4/3" aria-label="Ver trabajo 4: Instalación para centro universitario" data-title="Instalación para centro universitario" data-description="Instalación de equipos de cómputo para centro universitario."><span class="media" data-ph="img/trabajo-4.jpg · 1200×900"><img loading="lazy" src="img/trabajo-4.jpg" alt="Instalación de equipos de cómputo para centro universitario"></span><span class="shot-caption"><strong>Instalación para centro universitario</strong><span>Instalación de equipos de cómputo para centro universitario.</span></span></button>
+        <button class="shot rv" style="aspect-ratio:4/5" aria-label="Ver trabajo 5: Mantenimiento y limpieza" data-title="Mantenimiento y limpieza" data-description="Mantenimiento y limpieza de equipo de cómputo."><span class="media" data-ph="img/trabajo-5.jpg · 1200×1500"><img loading="lazy" src="img/trabajo-5.jpg" alt="Mantenimiento y limpieza de equipo de cómputo"></span><span class="shot-caption"><strong>Mantenimiento y limpieza</strong><span>Mantenimiento y limpieza de equipo de cómputo.</span></span></button>
+        <button class="shot rv" style="aspect-ratio:1/1" aria-label="Ver trabajo 6: Armado de equipo de oficina" data-title="Armado de equipo de oficina" data-description="Armado de un equipo de oficina e instalación del sistema operativo."><span class="media" data-ph="img/trabajo-6.jpg · 1200×1200"><img loading="lazy" src="img/trabajo-6.jpg" alt="Armado de equipo de oficina e instalación del sistema operativo"></span><span class="shot-caption"><strong>Armado de equipo de oficina</strong><span>Armado de un equipo de oficina e instalación del sistema operativo.</span></span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo trabajo -->
+  <section id="como-trabajo">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <h2>Cómo trabajo</h2>
+      </div>
+      <div class="process-cards">
+        <article class="process-card rv">
+          <h3>Diagnóstico claro</h3>
+          <p>Revisión física y de temperaturas; te digo exactamente qué necesita tu equipo antes de moverle algo.</p>
+        </article>
+        <article class="process-card rv">
+          <h3>Insumos de calidad</h3>
+          <p>Uso pasta térmica de alto rendimiento (Arctic MX-4 / MX-6), alcohol isopropílico y limpieza antiestática.</p>
+        </article>
+        <article class="process-card rv">
+          <h3>Entrega probada</h3>
+          <p>Pruebas de estrés de CPU/GPU y evidencia en foto y video de temperaturas y funcionamiento antes de entregarlo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Preguntas frecuentes -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <h2>Preguntas frecuentes</h2>
+      </div>
+      <div class="faq-list rv">
+        <details>
+          <summary>¿Necesito llevar cables, monitor o periféricos?</summary>
+          <div class="faq-answer"><p>No. Si es PC de escritorio, solo trae el gabinete. Si es laptop, tráela junto con su cargador original.</p></div>
+        </details>
+        <details>
+          <summary>¿Mis archivos, juegos o configuraciones se borran en el mantenimiento?</summary>
+          <div class="faq-answer"><p>No. El mantenimiento preventivo y el cambio de pasta térmica son únicamente físicos y no tocan tu disco ni tus datos. Solo se formatea si tú lo solicitas expresamente.</p></div>
+        </details>
+        <details>
+          <summary>¿Tienen servicio a domicilio?</summary>
+          <div class="faq-answer"><p>No. Por seguridad del equipo y para contar con toda la herramienta e insumos, todos los equipos se reciben únicamente en mi domicilio en Tlajomulco de Zúñiga con cita previa.</p></div>
+        </details>
+        <details>
+          <summary>¿Qué garantía ofrecen?</summary>
+          <div class="faq-answer"><p>En caso de upgrades o armados nuevos, las piezas conservan su garantía directa de tienda o fabricante.</p></div>
+        </details>
+        <details>
+          <summary>¿Cuánto tiempo tardan en entregar mi equipo?</summary>
+          <div class="faq-answer"><p>El mantenimiento preventivo normalmente se entrega el mismo día (2 a 4 horas). Armados a medida o diagnósticos complejos toman de 24 a 48 horas.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="contact">
+    <div class="wrap">
+      <div class="contact-in rv">
+        <div>
+        <h2>¿Tu PC necesita atención?</h2>
+        <p class="muted mt-3">¿Buscas una computadora para uso personal o gamer? Te apoyo con cotizaciones según tu uso y presupuesto.</p>
+        </div>
+        <a data-wa class="btn">Escríbeme por WhatsApp</a>
+      </div>
+      <dl class="contact-details rv">
+        <div><dt>Ubicación</dt><dd>Tlajomulco de Zúñiga, Jalisco.</dd></div>
+        <div><dt>Modalidad</dt><dd>Recepción únicamente en mi domicilio con cita previa (sin servicio a domicilio). La dirección exacta se comparte por WhatsApp al agendar.</dd></div>
+        <div><dt>Equipos</dt><dd>PC Gamer, Workstations, PC de oficina y Laptops (Windows y Linux).</dd></div>
+        <div><dt>Tiempo estimado</dt><dd>Mantenimiento preventivo el mismo día (2 a 4 horas); armados a medida en 24 a 48 horas.</dd></div>
+        <div><dt>Formas de pago</dt><dd>Efectivo y transferencia bancaria.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap">© <span id="year"></span> JB Tech Support · Tlajomulco de Zúñiga, Jalisco</div>
+  </footer>
+
+  <!-- Botón flotante -->
+  <a data-wa class="fab" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </a>
+
+  <!-- Lightbox -->
+  <dialog id="lb" aria-label="Visor de imágenes">
+    <button class="lb-btn lb-close" aria-label="Cerrar">✕</button>
+    <button class="lb-btn lb-prev" aria-label="Anterior">‹</button>
+    <img id="lb-img" alt="">
+    <button class="lb-btn lb-next" aria-label="Siguiente">›</button>
+    <div class="lb-caption" id="lb-caption" aria-live="polite"><strong></strong><span></span></div>
+    <span class="lb-count" id="lb-count"></span>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
