@@ -1,8 +1,9 @@
 services:
-  web:
+  portafolio:
     build: .
-    image: web-soporte-pc:latest
-    container_name: web-soporte-pc
-    restart: unless-stopped
+    image: web-mantenimiento:latest
+    pull_policy: build
+    container_name: web-mantenimiento
     ports:
-      - "8099:80
+      - "8099:80"
+    restart: unless-stopped
