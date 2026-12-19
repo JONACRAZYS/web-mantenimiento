@@ -4,7 +4,7 @@ services:
     image: web-soporte-pc:latest
     container_name: web-soporte-pc
     restart: unless-stopped
-    expose:
+    ports:
       - "8099:80"
     volumes:
       # Tus fotos: súbelas por SFTP/SMB a esta carpeta, sin reconstruir el contenedor.
